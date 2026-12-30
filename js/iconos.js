@@ -1,0 +1,48 @@
+/* Iconos propios de línea (24×24). El trazo usa currentColor; .r es el relleno naranja. */
+(function () {
+  const D = {
+    moto: '<circle class="r" cx="5.5" cy="16.5" r="3.5"/><circle class="r" cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.5 9 11h6l3.5 5.5M9 11l3 5.5h3M14 6h2.5l2 6M7 9h4"/>',
+    usuarios: '<circle class="r" cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-4 3-6 6.5-6s5.900 2 6.500 6M16 5a3.200 3.200 0 0 1 0 6M18 14.500c2 .8 3.200 2.600 3.500 5.500"/>',
+    impuestos: '<rect class="r" x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M9 17l6-6"/><circle cx="9.500" cy="11.500" r=".8"/><circle cx="14.500" cy="16.500" r=".8"/>',
+    imagenes: '<rect class="r" x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.500" cy="9.500" r="1.800"/><path d="m4 18 5-5 4 4 3-3 4 4"/>',
+    historico: '<circle class="r" cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2M4 5v4h4"/>',
+    producto: '<path class="r" d="m12 3 8 4.500v9L12 21l-8-4.500v-9Z"/><path d="m4 7.500 8 4.500 8-4.500M12 12v9"/>',
+    inicial: '<rect class="r" x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/><rect class="r" x="8.500" y="4" width="7" height="7"/>',
+    compras: '<path class="r" d="M6 7h15l-2 8H8Z"/><path d="M2 3h3l3 12"/><circle cx="9.500" cy="19.500" r="1.500"/><circle cx="17.500" cy="19.500" r="1.500"/>',
+    inventario: '<path class="r" d="M3 10 12 4l9 6v10H3Z"/><path d="M7 20v-7h10v7M7 16.500h10"/>',
+    ventas: '<rect class="r" x="3" y="10" width="18" height="10" rx="2"/><path d="M7 10V4h10v6M7 14h2m3 0h2m-7 3h10"/>',
+    pedidos: '<path class="r" d="M5 4h14v17l-2.300-1.500-2.400 1.500-2.300-1.500L9.700 21l-2.400-1.500L5 21Z"/><path d="m8.500 11 2.500 2.500 4.500-5"/>',
+    reporte: '<path class="r" d="M6 3h9l4 4v14H6Z"/><path d="M14 3v5h5M9.500 17v-3m3 3v-6m3 6v-4"/>',
+    pordia: '<rect class="r" x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4m8-4v4M8 14h2m3 0h3m-8 3h2"/>',
+    diarias: '<path class="r" d="M4 20v-6h4v6Zm6 0V9h4v11Zm6 0v-8h4v8Z"/><path d="m4 9 6-5 4 2 6-3"/>',
+    utilidad: '<path class="r" d="M9 8h6c3 2.500 4.500 5 4.500 8 0 3-2 5-4.500 5H9c-2.500 0-4.500-2-4.500-5 0-3 1.500-5.500 4.500-8Z"/><path d="m9 8-1.500-4h9L15 8M14 12.500c-3-1-4 1.500-2 2.300s1 3.200-2 2.200M12 11v8"/>',
+    ganancias: '<circle class="r" cx="8" cy="15" r="5.500"/><path d="M8 12v6M13 9l4-4 4 4m-4-4v10"/>',
+    top: '<path class="r" d="M7 4h10v5a5 5 0 0 1-10 0Z"/><path d="M7 6H4c0 3 1.500 4.500 3.500 4.500M17 6h3c0 3-1.500 4.500-3.500 4.500M12 14v4m-4 3h8l-1-3H9Z"/>',
+    base: '<ellipse class="r" cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.700 3.600 3 8 3s8-1.300 8-3V6M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/>',
+    ajuste: '<path class="r" d="M15 3a5 5 0 0 0-4.600 7L3.500 17a2.100 2.100 0 0 0 3 3l7-6.900A5 5 0 0 0 20 6.500l-3 3-3-.5-.5-3Z"/>',
+    cambiar: '<circle class="r" cx="9" cy="8" r="4"/><path d="M2.500 20c.6-4 3-6 6.500-6 1.300 0 2.400.3 3.300.8M14 18h7m-3-3 3 3-3 3"/>',
+    tablero: '<path class="r" d="M3 17a9 9 0 1 1 18 0Z"/><path d="m12 17 4-5M5 14l1.500.5M12 8v1.500M19 14l-1.500.5"/>',
+    ajustes: '<circle class="r" cx="12" cy="12" r="3.200"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2m0-14-2 2M7 17l-2 2"/>',
+    menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+    salir: '<path d="M10 4H5v16h5M9 12h11m-4-4 4 4-4 4"/>',
+    escudo: '<path d="M12 3 5 6v6c0 4.5 3 7.500 7 9 4-1.500 7-4.500 7-9V6Z"/><path d="m9 12 2 2 4-4"/>',
+    qr: '<path d="M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h2v2h-2zm4 0h2m-2 4h2v2h-2zm-4 0v2"/>',
+    carrito: '<path d="M2 3h3l2.500 11h11L21 7H6"/><circle cx="9" cy="19" r="1.500"/><circle cx="17" cy="19" r="1.500"/>',
+    buscar: '<circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/>',
+    lugar: '<path d="M12 21s-7-6-7-11.500a7 7 0 0 1 14 0C19 15 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/>',
+    reloj: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    whatsapp: '<path d="M4 20l1.300-4A8.500 8.500 0 1 1 8.500 19Z"/><path d="M9 8.500c0 4 2.500 6.500 6.500 6.500l1-1.800-2.300-1-1 1c-1.300-.5-2.300-1.500-2.800-2.800l1-1-1-2.300Z"/>',
+    cerrar: '<path d="M6 6l12 12M18 6 6 18"/>',
+    volver: '<path d="M20 12H4m6-6-6 6 6 6"/>',
+    /* categorías, para piezas sin foto */
+    frenos: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><circle cx="12" cy="6.500" r="1"/><circle cx="12" cy="17.500" r="1"/><circle cx="6.500" cy="12" r="1"/><circle cx="17.500" cy="12" r="1"/>',
+    transmision: '<circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3m0-14-3 3M8 16l-3 3"/>',
+    motor: '<path d="M7 4h10v8H7ZM7 7h10M7 9.500h10M10.500 12v6m3-6v6"/><circle cx="12" cy="19.500" r="2"/>',
+    electrico: '<rect x="3" y="7" width="18" height="13" rx="1.500"/><path d="M7 7V4.500h3V7m4 0V4.500h3V7M6 13h4m-2-2v4m6-2h4"/>',
+    llantas: '<circle cx="12" cy="12" r="9.500"/><circle cx="12" cy="12" r="6"/><path d="M12 6v12M6 12h12M7.800 7.800l8.400 8.400M16.200 7.800l-8.400 8.400"/>',
+    aceites: '<path d="M7 21V9l3-3h7v15ZM10 6V3h4v3M14 3l5 2M10 13h4v4h-4Z"/>',
+    luces: '<path d="M10 5c-6 0-8 3-8 7s2 7 8 7Zm4 2h7m-7 5h8m-8 5h7"/>',
+    suspension: '<path d="M12 2v3m0 14v3M8 5h8M8 19h8M8 7l8 2-8 2 8 2-8 2 8 2"/>'
+  };
+  window.icono = (n, clase = '') => `<svg class="ico ${clase}" viewBox="0 0 24 24" aria-hidden="true">${D[n] || D.producto}</svg>`;
+})();
