@@ -1,5 +1,7 @@
 # Motorrepuestos
 
+Publicada: https://lozano24292est-droid.github.io/motorrepuestos/ (hoja "Motorrepuestos - Base de datos").
+
 Catálogo para clientes (stock en vivo, carrito, pago con QR y comprobante por WhatsApp) y panel para el negocio.
 HTML, CSS y JavaScript sin frameworks; datos en Google Sheets mediante Apps Script.
 
